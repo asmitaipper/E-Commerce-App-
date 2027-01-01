@@ -7,37 +7,37 @@
   --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
 
-  /* Light Pastel Surfaces */
-  --bg: #faf7f2;
-  --bg-soft: #f4efe8;
+  /* Apricot Peach & Rosewater Pastel Boutique */
+  --bg: #fdf6f2;
+  --bg-soft: #f7ece6;
   --surface: #ffffff;
-  --surface-tint: #f8f5f0;
-  --border: #e7dfd4;
-  --border-strong: #d6cbbd;
+  --surface-tint: #fbf4f0;
+  --border: #eedfd6;
+  --border-strong: #dfc8bb;
 
   /* Refined Warm Ink */
-  --ink: #231f20;
-  --ink-secondary: #5c5450;
-  --ink-muted: #827873;
+  --ink: #2a201d;
+  --ink-secondary: #63534d;
+  --ink-muted: #8a7871;
 
-  /* Pastel Accents */
-  --sage: #5d8a74;
-  --sage-hover: #4b7360;
-  --sage-soft: #e8f2ec;
-  --sage-border: #c6ded0;
+  /* Primary Brand Accent: Warm Apricot-Terracotta */
+  --sage: #c26a55;
+  --sage-hover: #a85440;
+  --sage-soft: #faeae4;
+  --sage-border: #edc8bb;
 
-  --blush: #cf8a7c;
-  --blush-soft: #f9ece7;
-  --blush-border: #eccfc6;
+  --blush: #b86f86;
+  --blush-soft: #f9eaf0;
+  --blush-border: #e9cbd7;
 
   --lavender: #847ab0;
   --lavender-soft: #eeebf7;
   --lavender-border: #d8d2ea;
 
-  --butter: #c8a04c;
-  --butter-soft: #fbf3dc;
+  --butter: #c49642;
+  --butter-soft: #fcf3de;
 
-  --sky: #6b8fb0;
+  --sky: #5e84a6;
   --sky-soft: #e6eef5;
 
   --danger: #c45750;
@@ -74,9 +74,9 @@ body {
   color: var(--ink);
   background: var(--bg);
   background-image:
-    radial-gradient(ellipse 70% 42% at 10% 0%, rgba(232, 242, 236, 0.72), transparent 60%),
-    radial-gradient(ellipse 60% 40% at 92% 4%, rgba(249, 236, 231, 0.68), transparent 62%),
-    radial-gradient(ellipse 50% 35% at 60% 96%, rgba(238, 235, 247, 0.55), transparent 60%);
+    radial-gradient(ellipse 72% 44% at 10% 0%, rgba(250, 224, 211, 0.8), transparent 60%),
+    radial-gradient(ellipse 62% 42% at 92% 4%, rgba(248, 226, 236, 0.72), transparent 62%),
+    radial-gradient(ellipse 52% 38% at 55% 96%, rgba(252, 238, 214, 0.6), transparent 60%);
   background-attachment: fixed;
   min-height: 100vh;
   display: flex;
@@ -172,7 +172,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 247, 242, 0.86);
+  background: rgba(253, 246, 242, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
@@ -494,8 +494,8 @@ button {
   border-radius: var(--radius-xl);
   border: 1px solid var(--border);
   background:
-    radial-gradient(circle at 86% 24%, #f9ece7 0%, transparent 48%),
-    radial-gradient(circle at 12% 88%, #e8f2ec 0%, transparent 46%),
+    radial-gradient(circle at 86% 24%, #f9e4ee 0%, transparent 48%),
+    radial-gradient(circle at 12% 88%, #fae8df 0%, transparent 46%),
     var(--surface);
   padding: 36px 40px;
   display: grid;

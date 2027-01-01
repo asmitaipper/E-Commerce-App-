@@ -2,7 +2,7 @@
 
 A serene, design-led e-commerce web application built with a warm pastel interface (Alabaster, Soft Sage, Blush Peach, Lavender, Buttercream, and Powder Sky), complete shopping workflows, and an interactive UX Case Study view — crafted with zero-dependency HTML, CSS, and JavaScript.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-5d8a74?style=flat-square&logo=github)](https://asmitaipper.github.io/E-Commerce-App-/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-c26a55?style=flat-square&logo=github)](https://asmitaipper.github.io/E-Commerce-App-/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-847ab0?style=flat-square)](LICENSE)
 [![Tech Stack](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JavaScript-231f20?style=flat-square)]()
 
