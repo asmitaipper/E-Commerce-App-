@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>E‑Commerce App UI Redesign</title>
+  <meta name="description" content="A high-fidelity e-commerce discovery prototype with filters, favorites, and cart interactions." />
+  <title>Shoply · E-commerce discovery prototype</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -25,7 +26,7 @@
           placeholder="Search products, brands..."
           aria-label="Search products"
         />
-        <button class="icon-btn" aria-label="View favorites">♡</button>
+        <button class="icon-btn" aria-label="View favorites" id="favoritesButton">♡</button>
         <button class="icon-btn" aria-label="View cart" id="cartButton">
           🛒<span class="badge" id="cartCount">0</span>
         </button>
@@ -42,24 +43,24 @@
           <h3 class="filter-label">Price</h3>
           <div class="filter-row">
             <span>₹0</span>
-            <input type="range" min="0" max="100" value="40" />
-            <span>₹10,000+</span>
+            <input type="range" id="priceFilter" min="0" max="10000" step="500" value="10000" aria-label="Maximum price" />
+            <span id="priceValue">₹10,000</span>
           </div>
         </section>
 
         <section class="filter-group">
           <h3 class="filter-label">Category</h3>
           <label class="checkbox">
-            <input type="checkbox" checked /> All
+            <input type="checkbox" class="category-filter" data-category="all" checked /> All
           </label>
           <label class="checkbox">
-            <input type="checkbox" /> Clothing
+            <input type="checkbox" class="category-filter" data-category="clothing" /> Clothing
           </label>
           <label class="checkbox">
-            <input type="checkbox" /> Electronics
+            <input type="checkbox" class="category-filter" data-category="electronics" /> Electronics
           </label>
           <label class="checkbox">
-            <input type="checkbox" /> Home & Living
+            <input type="checkbox" class="category-filter" data-category="home" /> Home & Living
           </label>
         </section>
 
@@ -79,11 +80,10 @@
         <!-- Hero / experiment area -->
         <section class="hero" aria-label="Experiment section">
           <div class="hero-copy">
-            <p className="eyebrow">Case Study – UI/UX Redesign</p>
+            <p class="eyebrow">Case Study · UI/UX Redesign</p>
             <h1>Frictionless checkout for modern e‑commerce.</h1>
             <p class="hero-subtitle">
-              Redesigned navigation, product discovery, and checkout to reduce cognitive load and
-              increase completion rate in simulated A/B tests.
+              Redesigned navigation and product discovery to reduce cognitive load and make the next step obvious.
             </p>
             <div class="hero-actions">
               <button class="primary-btn" id="primaryCta">Primary CTA (Variant A)</button>
@@ -95,14 +95,14 @@
           </div>
           <div class="hero-metrics">
             <div class="metric-card">
-              <span class="metric-label">Simulated satisfaction</span>
-              <span class="metric-value">+30%</span>
-              <span class="metric-caption">after redesign and testing</span>
+              <span class="metric-label">Prototype mode</span>
+              <span class="metric-value">Interactive</span>
+              <span class="metric-caption">Filters, favorites, and cart are wired</span>
             </div>
             <div class="metric-card">
-              <span class="metric-label">Checkout drop‑off</span>
-              <span class="metric-value">‑18%</span>
-              <span class="metric-caption">in prototype flows</span>
+              <span class="metric-label">Research status</span>
+              <span class="metric-value">Proposed</span>
+              <span class="metric-caption">No user test results are claimed here</span>
             </div>
           </div>
         </section>
@@ -111,12 +111,13 @@
         <section class="products" aria-label="Product listing">
           <header class="products-header">
             <h2>Recommended for you</h2>
-            <span class="products-meta">Based on recent browsing and wishlist activity</span>
+            <span class="products-meta" id="productsMeta">5 products · demo catalog</span>
           </header>
 
           <div class="product-grid" id="productGrid">
             <!-- Cards inserted by JS -->
           </div>
+          <p class="interaction-status" id="interactionStatus" role="status" aria-live="polite">Choose a product to begin exploring.</p>
         </section>
       </section>
     </main>
